@@ -26,7 +26,7 @@ mongoose.connect(mongoURI)
 
 // ================= ROUTES =================
 
-// 🔐 LOGIN ROUTE (POST)
+//  LOGIN ROUTE (POST)
 app.post("/api/login", (req, res) => {
     const { email, password } = req.body;
 
@@ -46,21 +46,21 @@ app.post("/api/login", (req, res) => {
     });
 });
 
-// 🌐 HELLO ROUTE (GET)
+//  HELLO ROUTE (GET)
 app.get("/api/hello", (req, res) => {
     res.json({
         message: "Hello route working"
     });
 });
 
-// 🧪 TEST ROUTE (BROWSER CHECK)
+// TEST ROUTE (BROWSER CHECK)
 app.get("/api/login-test", (req, res) => {
     res.json({
         message: "Login API is working (test route)"
     });
 });
 
-// ⭐ PROFILE ROUTE (FIXED / READY FOR FUTURE JWT)
+//  PROFILE ROUTE (FIXED / READY FOR FUTURE JWT)
 app.get("/api/profile", (req, res) => {
     res.json({
         success: true,
@@ -72,7 +72,7 @@ app.get("/api/profile", (req, res) => {
     });
 });
 
-// 🏠 HOME ROUTE
+// HOME ROUTE
 app.get("/", (req, res) => {
     res.json({
         message: "Server is running successfully!",
@@ -85,14 +85,14 @@ app.get("/", (req, res) => {
     });
 });
 
-// ❌ 404 HANDLER
+// 404 HANDLER
 app.use((req, res) => {
     res.status(404).json({
         message: "Route not found"
     });
 });
 
-// 🚀 START SERVER
+// START SERVER
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
